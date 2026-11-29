@@ -1,0 +1,1220 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4e9d9">
+
+<title>Para mi papita ♡</title>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💗%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --papel: #f5ebdc;
+    --crema: #fffaf0;
+    --rosa: #b87980;
+    --rosa-oscuro: #92535c;
+    --tinta: #63483c;
+    --verde: #77816b;
+    --borde: #d9c5ae;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: var(--tinta);
+    background-color: var(--papel);
+    background-image:
+        radial-gradient(ellipse at 10% 20%, #e6c9ac44, transparent 45%),
+        radial-gradient(ellipse at 90% 80%, #c68d9322, transparent 45%),
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 3px,
+            #795b4010 4px
+        );
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    overflow-x: hidden;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+}
+
+::selection {
+    background: #dfb2b7;
+    color: #fff;
+}
+
+/* PORTADA */
+
+.portada {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 65px 25px;
+    text-align: center;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.portada::before {
+    content: "";
+    position: absolute;
+    inset: 18px;
+    border: 1px solid var(--borde);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.portada::after {
+    content: "";
+    position: absolute;
+    inset: 25px;
+    border: 1px dashed #c4a68b;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.fecha {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.sello {
+    width: 82px;
+    height: 82px;
+    border: 2px solid var(--rosa);
+    outline: 1px dashed var(--rosa);
+    outline-offset: 5px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 42px;
+    color: var(--rosa);
+    transform: rotate(-12deg);
+    margin: 20px;
+}
+
+.portada h1 {
+    font-size: clamp(65px, 12vw, 125px);
+    font-family: 'Caveat', cursive;
+    color: var(--rosa-oscuro);
+    line-height: 1;
+    font-weight: 600;
+    margin: 20px 0;
+    animation: aparecer 1.5s ease both;
+}
+
+.subtitulo {
+    font-size: clamp(23px, 4vw, 32px);
+    max-width: 580px;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+.adorno {
+    font-size: 28px;
+    letter-spacing: 12px;
+    color: var(--rosa);
+    margin: 20px 0;
+}
+
+.boton {
+    display: inline-block;
+    padding: 15px 32px;
+    border: 1px solid var(--rosa-oscuro);
+    border-radius: 3px;
+    background: var(--rosa-oscuro);
+    color: #fff8ef;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    text-decoration: none;
+    transition: transform .3s, background .3s;
+}
+
+.boton:hover {
+    background: #75434b;
+    transform: translateY(-3px);
+}
+
+.flechita {
+    margin-top: 28px;
+    font-size: 27px;
+    color: var(--rosa);
+    animation: flotar 2s ease-in-out infinite;
+}
+
+/* SECCIONES */
+
+.contenedor {
+    width: min(1050px, 90%);
+    margin: auto;
+}
+
+.seccion {
+    padding: 90px 0;
+}
+
+.etiqueta {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    color: var(--rosa-oscuro);
+}
+
+.titulo {
+    font-family: 'Caveat', cursive;
+    font-weight: 600;
+    font-size: clamp(42px, 7vw, 70px);
+    color: var(--rosa-oscuro);
+    text-align: center;
+    line-height: 1.1;
+    margin: 15px 0;
+}
+
+.descripcion {
+    font-size: 24px;
+    font-style: italic;
+    text-align: center;
+    max-width: 650px;
+    margin: 15px auto 45px;
+}
+
+.separador {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: min(500px, 80%);
+    margin: 0 auto;
+    color: var(--rosa);
+    font-size: 25px;
+}
+
+.separador::before,
+.separador::after {
+    content: "";
+    height: 1px;
+    background: var(--borde);
+    flex: 1;
+}
+
+/* GALERIA POLAROID */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px 25px;
+    padding: 25px 10px;
+}
+
+.polaroid {
+    position: relative;
+    display: block;
+    width: 100%;
+    border: none;
+    background: #fffcf4;
+    padding: 12px 12px 18px;
+    box-shadow: 3px 8px 20px #67492c25;
+    transform: rotate(var(--giro));
+    transition: transform .35s, box-shadow .35s;
+    color: var(--tinta);
+}
+
+.polaroid::before {
+    content: "";
+    width: 75px;
+    height: 24px;
+    position: absolute;
+    top: -12px;
+    left: calc(50% - 37px);
+    background: #d5bc8c88;
+    transform: rotate(-5deg);
+    z-index: 2;
+}
+
+.polaroid:hover,
+.polaroid:focus-visible {
+    transform: rotate(0deg) scale(1.06);
+    box-shadow: 5px 15px 30px #67492c35;
+    z-index: 3;
+}
+
+.foto-contenedor {
+    aspect-ratio: 4/5;
+    background: #e9ddce;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+}
+
+.polaroid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: saturate(.88) contrast(.96);
+    grid-area: 1/1;
+}
+
+.foto-faltante {
+    grid-area: 1/1;
+    color: #a58b76;
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+}
+
+.polaroid p {
+    font-family: 'Caveat', cursive;
+    font-size: 24px;
+    margin: 12px 0 0;
+    line-height: 1.1;
+}
+
+/* FOTOS AMPLIADAS */
+
+.visor {
+    position: fixed;
+    inset: 0;
+    background: #241a17e8;
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 25px;
+}
+
+.visor.activo {
+    display: flex;
+}
+
+.visor img {
+    max-width: 88vw;
+    max-height: 75vh;
+    object-fit: contain;
+    border: 9px solid #fff8eb;
+    box-shadow: 0 10px 50px #0005;
+}
+
+.visor p {
+    color: #fff5e4;
+    font-family: 'Caveat', cursive;
+    font-size: 30px;
+    text-align: center;
+}
+
+.cerrar {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 40px;
+}
+
+/* MUSICA */
+
+.musica {
+    max-width: 850px;
+    margin: auto;
+}
+
+.disco {
+    width: 135px;
+    height: 135px;
+    margin: 0 auto 35px;
+    border-radius: 50%;
+    background:
+        repeating-radial-gradient(
+            circle,
+            #302724 0px,
+            #302724 3px,
+            #493a34 4px,
+            #302724 5px
+        );
+    box-shadow: 4px 8px 15px #0003;
+    display: grid;
+    place-items: center;
+    animation: girar 14s linear infinite;
+}
+
+.disco-centro {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #c99499;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    color: #fff8ec;
+}
+
+.lista-musica {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.cancion {
+    background: #fff8ed;
+    padding: 15px;
+    border: 1px solid #ddc8b4;
+    box-shadow: 3px 5px 15px #63483c0d;
+    border-radius: 5px;
+}
+
+.cancion p {
+    font-family: 'Caveat', cursive;
+    font-size: 24px;
+    margin: 0 0 12px;
+    color: var(--rosa-oscuro);
+}
+
+.cancion iframe {
+    display: block;
+    width: 100%;
+    height: 152px;
+    border: 0;
+    border-radius: 12px;
+}
+
+.enlace-musica {
+    display: block;
+    text-align: right;
+    margin-top: 10px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    color: var(--verde);
+}
+
+/* CARTA */
+
+.carta-contenedor {
+    max-width: 760px;
+    margin: auto;
+    position: relative;
+}
+
+.carta {
+    position: relative;
+    background-color: #fff9ed;
+    background-image: repeating-linear-gradient(
+        transparent,
+        transparent 34px,
+        #a78d7018 35px
+    );
+    padding: clamp(30px, 7vw, 70px);
+    border: 1px solid #d9c5ae;
+    box-shadow: 6px 10px 30px #63483c20;
+    transform: rotate(-.7deg);
+}
+
+.carta::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid #d9c5ae;
+    pointer-events: none;
+}
+
+.carta h3 {
+    font-family: 'Caveat', cursive;
+    font-size: 44px;
+    font-weight: 600;
+    color: var(--rosa-oscuro);
+    margin: 0 0 20px;
+}
+
+.carta p {
+    font-family: 'Caveat', cursive;
+    font-size: clamp(24px, 4vw, 30px);
+    line-height: 1.55;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.firma {
+    text-align: right;
+    color: var(--rosa-oscuro);
+    font-weight: 700;
+}
+
+.sello-carta {
+    width: 65px;
+    height: 65px;
+    border-radius: 45% 52% 46% 50%;
+    background: #a55360;
+    color: #e9b6b9;
+    display: grid;
+    place-items: center;
+    font-size: 35px;
+    box-shadow: 3px 5px 8px #0002,
+                inset 0 0 0 5px #934650;
+    margin: 25px auto 0;
+}
+
+/* SORPRESA FINAL */
+
+.sorpresa {
+    text-align: center;
+    padding: 70px 25px;
+    background: #e5e6d7;
+    border: 1px solid #b8bda7;
+    outline: 1px solid #b8bda7;
+    outline-offset: -10px;
+    position: relative;
+}
+
+.sorpresa .titulo {
+    color: #637256;
+}
+
+.sorpresa .boton {
+    background: #637256;
+    border-color: #637256;
+}
+
+.sorpresa .boton:hover {
+    background: #4d5c42;
+}
+
+.picnic-icono {
+    font-size: 65px;
+    margin: 20px;
+}
+
+footer {
+    padding: 45px 20px;
+    text-align: center;
+    font-family: 'Caveat', cursive;
+    font-size: 24px;
+    color: var(--rosa-oscuro);
+}
+
+/* ANIMACIONES */
+
+.revelar {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .9s ease, transform .9s ease;
+}
+
+.revelar.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.corazon-flotante {
+    position: fixed;
+    bottom: -40px;
+    color: #b87980;
+    pointer-events: none;
+    z-index: 5;
+    animation: subir 6s linear forwards;
+}
+
+@keyframes subir {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: .6;
+    }
+    100% {
+        transform: translateY(-115vh) rotate(30deg);
+        opacity: 0;
+    }
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes flotar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(8px); }
+}
+
+@keyframes girar {
+    to { transform: rotate(360deg); }
+}
+
+/* CELULARES */
+
+@media (max-width: 800px) {
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 20px;
+    }
+
+    .seccion {
+        padding: 65px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .lista-musica {
+        grid-template-columns: 1fr;
+    }
+
+    .polaroid {
+        padding: 8px 8px 14px;
+    }
+
+    .polaroid p {
+        font-size: 20px;
+    }
+
+    .portada::before {
+        inset: 10px;
+    }
+
+    .portada::after {
+        inset: 16px;
+    }
+
+    .descripcion {
+        font-size: 21px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .revelar {
+        opacity: 1;
+        transform: none;
+    }
+
+    .corazon-flotante {
+        display: none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PORTADA -->
+
+<header class="portada">
+
+    <div class="fecha" id="fecha"></div>
+
+    <div class="sello">♡</div>
+
+    <h1 id="tituloPrincipal"></h1>
+
+    <p class="subtitulo" id="subtitulo"></p>
+
+    <div class="adorno">❧ ♡ ❧</div>
+
+    <a href="#recuerdos" class="boton">
+        Abre tu regalito ♡
+    </a>
+
+    <div class="flechita">↓</div>
+
+</header>
+
+<!-- FOTOGRAFIAS -->
+
+<main class="contenedor">
+
+    <section class="seccion revelar" id="recuerdos">
+
+        <div class="etiqueta">Capítulo 01</div>
+
+        <h2 class="titulo">Pedacitos de nosotros</h2>
+
+        <p class="descripcion" id="textoFotos"></p>
+
+        <div class="galeria" id="galeria"></div>
+
+    </section>
+
+    <div class="separador">♡</div>
+
+    <!-- CANCIONES -->
+
+    <section class="seccion revelar">
+
+        <div class="etiqueta">Capítulo 02</div>
+
+        <h2 class="titulo">
+            Si mi amor tuviera una melodía...
+        </h2>
+
+        <p class="descripcion" id="textoMusica"></p>
+
+        <div class="disco">
+            <div class="disco-centro">♡</div>
+        </div>
+
+        <div class="musica">
+            <div class="lista-musica" id="canciones"></div>
+        </div>
+
+    </section>
+
+    <div class="separador">♡</div>
+
+    <!-- CARTA -->
+
+    <section class="seccion revelar">
+
+        <div class="etiqueta">Capítulo 03</div>
+
+        <h2 class="titulo">De mi corazón al tuyo</h2>
+
+        <p class="descripcion">
+            Algunas cosas que quería decirte...
+        </p>
+
+        <div class="carta-contenedor">
+
+            <article class="carta">
+
+                <h3 id="tituloCarta"></h3>
+
+                <div id="cuerpoCarta"></div>
+
+                <p class="firma" id="firmaCarta"></p>
+
+                <div class="sello-carta">♡</div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <div class="separador">♡</div>
+
+    <!-- PICNIC -->
+
+    <section class="seccion revelar">
+
+        <div class="sorpresa">
+
+            <div class="etiqueta">
+                Un último regalito
+            </div>
+
+            <div class="picnic-icono">
+                🧺 🌷
+            </div>
+
+            <h2 class="titulo">
+                ¿Nos vamos de picnic?
+            </h2>
+
+            <p class="descripcion" id="textoPicnic"></p>
+
+            <a id="enlacePicnic"
+               class="boton"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Ir a nuestro picnic ♡
+
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer id="piePagina"></footer>
+
+<!-- VISOR DE FOTOGRAFIAS -->
+
+<div class="visor" id="visor"
+     role="dialog"
+     aria-modal="true"
+     aria-label="Fotografía ampliada"
+     aria-hidden="true">
+
+    <button class="cerrar"
+            id="cerrarVisor"
+            aria-label="Cerrar fotografía">×</button>
+
+    <img id="fotoGrande" alt="">
+
+    <p id="fraseGrande"></p>
+
+</div>
+
+<script>
+
+/* ==========================================
+
+       PERSONALIZA TU PAGINA AQUI ♡
+
+   ========================================== */
+
+const CONFIG = {
+
+    // TITULO Y PORTADA
+
+    titulo: "Para mi papita ♡",
+
+    fecha: "Un día especial para mi persona favorita",
+
+    subtitulo:
+        "Entre tantas personas, tantos lugares y tantas casualidades, qué bonito fue coincidir contigo.",
+
+
+    // TEXTO DE LA GALERIA
+
+    textoFotos:
+        "Si pudiera guardar mis momentos favoritos en una cajita, estaría llena de recuerdos contigo.",
+
+
+    // FOTOGRAFIAS Y SUS FRASES
+
+    fotos: [
+
+        {
+            archivo: "fotos/foto1.jpg",
+            frase: "Mi lugar favorito"
+        },
+
+        {
+            archivo: "fotos/foto2.jpg",
+            frase: "Qué bonito coincidir"
+        },
+
+        {
+            archivo: "fotos/foto3.jpg",
+            frase: "Tú y yo"
+        },
+
+        {
+            archivo: "fotos/foto4.jpg",
+            frase: "Mi persona favorita"
+        },
+
+        {
+            archivo: "fotos/foto5.jpg",
+            frase: "Un recuerdo bonito"
+        },
+
+        {
+            archivo: "fotos/foto6.jpg",
+            frase: "Siempre contigo"
+        },
+
+        {
+            archivo: "fotos/foto7.jpg",
+            frase: "Mi papita hermosa"
+        },
+
+        {
+            archivo: "fotos/foto8.jpg",
+            frase: "Por muchos recuerdos más"
+        }
+
+    ],
+
+
+    // MUSICA DEDICADA
+
+    textoMusica:
+        "Hay canciones que ya no puedo escuchar sin pensar en ti. Estas son algunas de ellas.",
+
+    canciones: [
+
+        {
+            id: "0Nei8nqvKn8xQGBCdqE1Sy",
+            dedicatoria: "Esta me hace pensar en ti ♡"
+        },
+
+        {
+            id: "5Yhti6baaZnDyzehjTuAwZ",
+            dedicatoria: "Para mi persona favorita"
+        },
+
+        {
+            id: "1OubIZ0ARYCUq5kceYUQiO",
+            dedicatoria: "Un poquito de lo que siento"
+        },
+
+        {
+            id: "0ntQJM78wzOLVeCUAW7Y45",
+            dedicatoria: "Escúchala pensando en mí"
+        },
+
+        {
+            id: "2VhJ4nrPorAbySEgO4V0BS",
+            dedicatoria: "Porque me recuerdas a esta canción"
+        },
+
+        {
+            id: "63bwUT2JAPomuoIITQ2Iiy",
+            dedicatoria: "Con todo mi amor ♡"
+        }
+
+    ],
+
+
+    // CARTA PERSONALIZADA
+
+    carta: {
+
+        titulo: "Para Snoopy:",
+
+        parrafos: [
+
+            `Feliz cumpleaños mi cielo,`,
+
+            `Espero de todo corazón que este día sea tan especial para ti como lo eres para mí.`,
+
+            `Gracias por todos los momentos tan especiales. Espero que te guste tu regalo, fue hecho con todo el amor del mundo.`,
+
+            `Je t'aime. ♡`
+
+        ],
+
+        firma: "Con todo mi amor, para ti ♡"
+
+    },
+
+
+    // ENLACE AL PICNIC
+
+    picnic:
+        "https://johanaafy.github.io/birthday-papita/",
+
+    textoPicnic:
+        "Quería regalarte un pequeño lugar en el mundo donde pudiéramos estar tú y yo. Así que preparé algo especial para ti. Espero que te guste tanto como a mí me gustó hacerlo.",
+
+
+    // TEXTO FINAL
+
+    pie:
+        "Hecho con mucho amor, especialmente para mi papita ♡"
+
+};
+
+/* ==========================================
+
+      FIN DE LA PERSONALIZACION
+
+      NO NECESITAS MODIFICAR LO DE ABAJO
+
+   ========================================== */
+
+const $ = id => document.getElementById(id);
+
+document.title = CONFIG.titulo;
+
+$("tituloPrincipal").textContent = CONFIG.titulo;
+$("fecha").textContent = CONFIG.fecha;
+$("subtitulo").textContent = CONFIG.subtitulo;
+
+$("textoFotos").textContent = CONFIG.textoFotos;
+$("textoMusica").textContent = CONFIG.textoMusica;
+
+$("tituloCarta").textContent = CONFIG.carta.titulo;
+$("firmaCarta").textContent = CONFIG.carta.firma;
+
+$("textoPicnic").textContent = CONFIG.textoPicnic;
+$("enlacePicnic").href = CONFIG.picnic;
+
+$("piePagina").textContent = CONFIG.pie;
+
+
+/* CREAR GALERIA */
+
+const giros = [-5, 3, -3, 5, 3, -4, 4, -3];
+
+CONFIG.fotos.forEach((foto, i) => {
+
+    const tarjeta = document.createElement("button");
+
+    tarjeta.className = "polaroid";
+    tarjeta.type = "button";
+
+    tarjeta.style.setProperty(
+        "--giro",
+        giros[i % giros.length] + "deg"
+    );
+
+    const contenedor = document.createElement("div");
+    contenedor.className = "foto-contenedor";
+
+    const marcador = document.createElement("span");
+    marcador.className = "foto-faltante";
+    marcador.textContent = "Foto " + (i + 1) + " ♡";
+
+    const imagen = document.createElement("img");
+
+    imagen.src = foto.archivo;
+    imagen.alt = foto.frase;
+    imagen.loading = "lazy";
+
+    imagen.addEventListener("error", () => {
+        imagen.style.display = "none";
+        tarjeta.disabled = true;
+    });
+
+    const frase = document.createElement("p");
+    frase.textContent = foto.frase;
+
+    contenedor.append(marcador, imagen);
+
+    tarjeta.append(contenedor, frase);
+
+    tarjeta.addEventListener("click", () => {
+        abrirFoto(foto, tarjeta);
+    });
+
+    $("galeria").appendChild(tarjeta);
+
+});
+
+
+/* VISOR DE FOTOGRAFIAS */
+
+let fotoActiva = null;
+
+function abrirFoto(foto, tarjeta) {
+
+    fotoActiva = tarjeta;
+
+    $("fotoGrande").src = foto.archivo;
+    $("fotoGrande").alt = foto.frase;
+
+    $("fraseGrande").textContent = foto.frase;
+
+    $("visor").classList.add("activo");
+    $("visor").setAttribute("aria-hidden", "false");
+
+    document.body.style.overflow = "hidden";
+
+    $("cerrarVisor").focus();
+
+}
+
+function cerrarFoto() {
+
+    $("visor").classList.remove("activo");
+    $("visor").setAttribute("aria-hidden", "true");
+
+    document.body.style.overflow = "";
+
+    if (fotoActiva) {
+        fotoActiva.focus();
+    }
+
+}
+
+$("cerrarVisor").addEventListener("click", cerrarFoto);
+
+$("visor").addEventListener("click", e => {
+
+    if (e.target === $("visor")) {
+        cerrarFoto();
+    }
+
+});
+
+document.addEventListener("keydown", e => {
+
+    if (!$("visor").classList.contains("activo")) {
+        return;
+    }
+
+    if (e.key === "Escape") {
+        cerrarFoto();
+    }
+
+    if (e.key === "Tab") {
+        e.preventDefault();
+        $("cerrarVisor").focus();
+    }
+
+});
+
+
+/* CREAR REPRODUCTORES DE SPOTIFY */
+
+CONFIG.canciones.forEach((cancion, i) => {
+
+    const tarjeta = document.createElement("article");
+    tarjeta.className = "cancion";
+
+    const dedicatoria = document.createElement("p");
+
+    dedicatoria.textContent =
+        String(i + 1).padStart(2, "0") +
+        " · " + cancion.dedicatoria;
+
+    const reproductor = document.createElement("iframe");
+
+    reproductor.src =
+        "https://open.spotify.com/embed/track/" +
+        cancion.id +
+        "?utm_source=generator&theme=0";
+
+    reproductor.title = "Canción dedicada " + (i + 1);
+
+    reproductor.loading = "lazy";
+
+    reproductor.allow =
+        "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
+
+    reproductor.setAttribute("allowfullscreen", "");
+
+    const enlace = document.createElement("a");
+
+    enlace.href =
+        "https://open.spotify.com/track/" + cancion.id;
+
+    enlace.target = "_blank";
+    enlace.rel = "noopener noreferrer";
+    enlace.className = "enlace-musica";
+
+    enlace.textContent = "Escuchar en Spotify ↗";
+
+    tarjeta.append(
+        dedicatoria,
+        reproductor,
+        enlace
+    );
+
+    $("canciones").appendChild(tarjeta);
+
+});
+
+
+/* CREAR CARTA */
+
+CONFIG.carta.parrafos.forEach(texto => {
+
+    const parrafo = document.createElement("p");
+
+    parrafo.textContent = texto;
+
+    $("cuerpoCarta").appendChild(parrafo);
+
+});
+
+
+/* ANIMACIONES AL DESPLAZARSE */
+
+if ("IntersectionObserver" in window) {
+
+    const observador = new IntersectionObserver(
+        entradas => {
+
+            entradas.forEach(entrada => {
+
+                if (entrada.isIntersecting) {
+
+                    entrada.target.classList.add("visible");
+
+                    observador.unobserve(entrada.target);
+
+                }
+
+            });
+
+        },
+
+        { threshold: 0.08 }
+
+    );
+
+    document.querySelectorAll(".revelar").forEach(
+        elemento => observador.observe(elemento)
+    );
+
+} else {
+
+    document.querySelectorAll(".revelar").forEach(
+        elemento => elemento.classList.add("visible")
+    );
+
+}
+
+
+/* CORAZONES FLOTANTES */
+
+function crearCorazon() {
+
+    const corazon = document.createElement("span");
+
+    corazon.className = "corazon-flotante";
+    corazon.setAttribute("aria-hidden", "true");
+
+    corazon.textContent = Math.random() > .5 ? "♡" : "♥";
+
+    corazon.style.left = Math.random() * 100 + "vw";
+
+    corazon.style.fontSize =
+        (12 + Math.random() * 16) + "px";
+
+    document.body.appendChild(corazon);
+
+    setTimeout(() => corazon.remove(), 6000);
+
+}
+
+if (!window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+).matches) {
+
+    setInterval(crearCorazon, 2200);
+
+}
+
+</script>
+
+</body>
+</html>
